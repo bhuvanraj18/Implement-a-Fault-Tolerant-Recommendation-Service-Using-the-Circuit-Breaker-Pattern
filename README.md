@@ -96,3 +96,6 @@ Updated to avoid port conflict: `API_PORT=8081`
 
 -   **Build Fix**: Removed unused Go imports (`fmt`, `context`, `io`) to resolve build failures.
 -   **Port Conflict**: Changed default external port to `8081` to avoid `bind:8080` errors on some systems.
+[main dc5cf84] test: add linux verification scriptecho.
+ 1 file changed, 82 insertions(+)
+ create mode 100644 verify_requirements.bat
